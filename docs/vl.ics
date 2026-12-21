@@ -27,166 +27,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:8527e1e36a015f28e4d1@vl-kalender
-DTSTAMP:20261214T205454Z
-DTSTART;TZID=Europe/Berlin:20261114T150000
-DTEND;TZID=Europe/Berlin:20261114T180000
-SUMMARY:VL: FLINTA* DRUMWORKSHOP
-LOCATION:VL\, Ludwigstraße 37\, 06110 Halle (Saale)
-DESCRIPTION:Am 14. November sind interessierte FLINTA* herzlich eingeladen 
- im Rahmen eines kostenlosen Drumworkshops ihr Interesse zu vertiefen oder 
- das erste Mal ein paar Rhythmen zu spielen\, das Instrument kennenzulernen
-  und sich mit anderen Menschen über Musik und Technik auszutauschen. Von 
- 15 bis 19 Uhr können in Gruppen- oder Einzelunterricht erste Grundlagen g
- eschaffen\, ein paar Beats gespielt und das Wissen rund um Wartung und Pfl
- ege eines Schlagezugs vertieft werden. Meldet euch hierzu direkt bei Lucy 
- an: lucyka.drums@posteo.de. Sie ist tourende Musikerin und spielt unter an
- derem Schlagzeug in der Punkband TV MOMS.\nAb 19 Uhr gibt es für alle Tei
- lnehmenden und Musikbegeisterte eine kurze Pause. Frisch gestärkt geht es
-  dann ab ca. 20 Uhr weiter mit einer Jamsession/Open stage für FLINTA*. I
- nstrumente stehen bereit.\nWir freuen uns auf euch.\n\nQuelle: https://www
- .ludwigstrasse37.de/
-URL:https://www.ludwigstrasse37.de/
-END:VEVENT
-BEGIN:VEVENT
-UID:4f9cef0a02c8128a5801@vl-kalender
-DTSTAMP:20261214T205454Z
-DTSTART;TZID=Europe/Berlin:20261120T190000
-DTEND;TZID=Europe/Berlin:20261120T220000
-SUMMARY:VL: OFFENE DISKUSSIONSRUNDE AM KNEIPENTISCH - Gruppe Artemis: "Welc
- he analytische Kraft besitzt die Betrachtung der spezifisch 'weiblichen Wu
- t' im Zusammenhang mit der Geschlechterhierarchie und lässt sich die viel
-  beschworene Nutzbarmachung der Wut in einer Weise begründen?"
-LOCATION:VL\, Ludwigstraße 37\, 06110 Halle (Saale)
-DESCRIPTION:Wir laden euch ein mit uns den Abend zu verbringen. Wir wollen 
- bei ein paar Getränken über die Frage "Welche analytische Kraft besitzt 
- die Betrachtung der spezifisch 'weiblichen Wut' im Zusammenhang mit der Ge
- schlechterhierarchie und lässt sich die viel beschworene Nutzbarmachung d
- er Wut in einer Weise begründen?" diskutieren. Mit oder ohne Vorbereitung
-  freuen wir uns über alle Diskussionspartnerinnen\, die Bock haben. Auf u
- nseren Seiten (Website\, Instagram) findest du Literatur die wir für dies
- es Thema als erste Inspiration nutzen.\nEine Veranstaltung der Gruppe Arte
- mis [Instagram].\n\nQuelle: https://www.ludwigstrasse37.de/
-URL:https://www.ludwigstrasse37.de/
-END:VEVENT
-BEGIN:VEVENT
-UID:cccb2f1362d927e8a1dd@vl-kalender
-DTSTAMP:20261214T205454Z
-DTSTART;TZID=Europe/Berlin:20261121T200000
-DTEND;TZID=Europe/Berlin:20261121T230000
-SUMMARY:VL: MATRONE + THE ANTIKAROSHI
-LOCATION:VL\, Ludwigstraße 37\, 06110 Halle (Saale)
-DESCRIPTION:MATRONE (Punk\, Grunge\, Noise\, HC\, Flamenco - Hamburg) - Ron
- ja (Drums\, Sampler\, Percussion und Sensory Percussion) und Marta (Gitarr
- e\, Vocals\, Octaver und Loops): nur zwei Menschen aber eine Menge Lärm. 
- Mal krachend treibend\, mal melodiös\, die Klangteppiche gehen ineinander
-  ein und nehmen die Zuhörenden mit auf eine Reise durch verschiedenste St
- ilrichtungen und Gefühle. Post-Punk\, Grunge\, Noise und Hardcore\, aber 
- auch Latin Grooves\, Flamenco\, Stoner Rock\, und am Ende\, dasie auch ger
- ne auf der Bühne zwischendurch improvisieren\, alles was sie gerade antre
- ibt.Nicht nur die Musik\, auch die Lyrics sind Ventil für Gefühle und We
- ltschmerz\,mit dem Ziel sie in Stärkung und Gemeinschaftsgefühl umzuwand
- eln. Beide hatten - schon seeeehr lange her - bei INKYSHOT das erste Mal z
- usammengespielt\, danach getrennt in Bands wie MAISON DERRIERE\, MISFRED\,
-  S.o.S. (SORT OF SOBER) und NOTGEMEINSCHAFT PETER PAN. Außerdem\, nicht z
- u unterschätzen\, arbeiten beide in einer Musikwerkstatt mit Kindern und 
- Jugendlichen\, was sie dazu ZWINGT immer wieder sehr weit aus der Komfortz
- one zu gehen\, und die musikalischen Grenzen auszuweiten.\nTHE ANTIKAROSHI
-  (Post-Hardcore\, Noise Rock\, Punk - Potsdam) - Seit gut 17 Jahren gibt e
- s das Trio. In der Besetzung Drums\, Bassguitar\, Guitar\, Keys und Voc\, 
- werden hier stetig die Grenzen so unterschiedlicher Genres wie Punk\, Jazz
- \, Noise auf einem soliden Rockfundament ausgelotet. Dabei wurden bisher 5
-  Alben auf dem großartigen Exile on Mainstream Label (u.a. DÄLEK\, DYSE\
- , A WHIS\n\nQuelle: https://www.ludwigstrasse37.de/
-URL:https://www.ludwigstrasse37.de/
-END:VEVENT
-BEGIN:VEVENT
-UID:d1585728b28e7832577b@vl-kalender
-DTSTAMP:20261214T205454Z
-DTSTART;TZID=Europe/Berlin:20261127T190000
-DTEND;TZID=Europe/Berlin:20261127T220000
-SUMMARY:VL: LESUNG MIT MUSIK - AG Antisemitismus in der kosmotique (Dresden
- ) und Friends: "... Wecker\, Waffen\, Wut und Widerstand" (Reihe: Gegen je
- den Antisemitismus)
-LOCATION:VL\, Ludwigstraße 37\, 06110 Halle (Saale)
-DESCRIPTION:Wir laden zu einer Lesung aus Ingrid Strobls Werken zu jüdisch
- en Widerstandskämpferinnen während des Nationalsozialismus in Ost- und W
- esteuropa. Wir lesen aus "Sag nie\, du gehst den letzten Weg - Frauen im b
- ewaffneten Widerstand gegen Faschismus und deutsche Besatzung" (1989) und 
- "Die Angst kam erst danach. Jüdische Frauen im Widerstand 1939–1945" (1
- 998).\nEinige der Interviews mit den Kämpferinnen entstanden kurz vor ihr
- er Verhaftung. Im Knast setzt Ingrid Strobl ihre Arbeit an den Büchern fo
- rt. Sie ist eine der ersten deutschsprachigen linken Journalist:innen\, di
- e sich dem jüdischem Widerstand widmete. Ihr ist es zu verdanken dass wir
-  die Geschichten und den Mut von Chaika Grossman\, Hannie Schaft\, Truus M
- enger\, Emilia Landau\, Niuta Tejtelbojm\, Roza Robota und vielen anderen 
- kennen.\nDen berühmtesten Wecker der westdeutschen Nachkriegsgeschichte k
- aufte einst Ingrid Strobl. Sein Ende fand das Gerät als Zeitzünder bei e
- inem Brandanschlag der Revolutionären Zellen auf ein Lufthansagebäude im
-  Jahr 1986. Mit dem Anschlag protestierten die RZ\, die von den 1970ern bi
- s in die 1990er Jahre hinein in der Bundesrepublik aktiv waren\, gegen die
-  Abschiebung von Asylsuchenden sowie die Praxis des Sextourismus\, die dur
- ch Lufthansa-Flüge ermöglicht wurden.\nDreißig Jahre später reflektier
- t Ingrid Strobl in "Vermessene Zeit - Der Wecker\, der Knast und ich" übe
- r die Zeit im Gefängnis\, politischen Aktivismus von Frauen in seiner Zei
- t und was das mit ihr zu tun hat. Auch aus diesem Buch werden wir \n\nQuel
- le: https://www.ludwigstrasse37.de/
-URL:https://www.ludwigstrasse37.de/
-END:VEVENT
-BEGIN:VEVENT
-UID:c5b5f8fb4ee1701c52e9@vl-kalender
-DTSTAMP:20261214T205454Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:VL: GESCHLOSSENE VERANSTALTUNG
-LOCATION:VL\, Ludwigstraße 37\, 06110 Halle (Saale)
-DESCRIPTION:Quelle: https://www.ludwigstrasse37.de/
-URL:https://www.ludwigstrasse37.de/
-END:VEVENT
-BEGIN:VEVENT
-UID:2665cc509bd14e690bf9@vl-kalender
-DTSTAMP:20261214T205454Z
-DTSTART;TZID=Europe/Berlin:20261205T180000
-DTEND;TZID=Europe/Berlin:20261205T210000
-SUMMARY:VL: Drittes internationales Dinostapeln
-LOCATION:VL\, Ludwigstraße 37\, 06110 Halle (Saale)
-DESCRIPTION:Sei auch du Teil des dritten internationalen Dinostapelns. Dies
- es Jahr wird nur in Teams von 3-5 Personen gestapelt. Anmeldungen werden b
- is 19:30 Uhr angenommen. Aussagekräftige Teamnamen sind notwendig. Demnä
- chst wird auch das Regelwerk bekannt gegeben. Eines sei gesagt: wir wollen
-  hoch hinaus. Stellt Euch.\n\nQuelle: https://www.ludwigstrasse37.de/
-URL:https://www.ludwigstrasse37.de/
-END:VEVENT
-BEGIN:VEVENT
-UID:17dc498222eea732749d@vl-kalender
-DTSTAMP:20261214T205454Z
-DTSTART;TZID=Europe/Berlin:20261209T200000
-DTEND;TZID=Europe/Berlin:20261209T230000
-SUMMARY:VL: TEXTE UND KONZERT - Robert Stadlober: Stefan Heym
-LOCATION:VL\, Ludwigstraße 37\, 06110 Halle (Saale)
-DESCRIPTION:Robert Stadlober: "Das VL und die Stadt Halle haben einen beson
- deren Platz in meinem Herzen. Nachdem was in Sachsen-Anhalt gerade los ist
- \, hab ich mir gedacht: fahren wir mal hin. Damit wir uns alle versichern.
-  Uns gibt es! Und vor allem bring ich Stefan Heym mit. Der ist schon mit g
- anz anderen als diesem Herren in zu engen Anzügen fertig geworden! Kommt 
- ihr doch auch!"\n\nQuelle: https://www.ludwigstrasse37.de/
-URL:https://www.ludwigstrasse37.de/
-END:VEVENT
-BEGIN:VEVENT
-UID:2f5574ae2f2a0bb68938@vl-kalender
-DTSTAMP:20261214T205454Z
-DTSTART;TZID=Europe/Berlin:20261212T220000
-DTEND;TZID=Europe/Berlin:20261213T010000
-SUMMARY:VL: DEAF BLIND DUMB (DBD)
-LOCATION:VL\, Ludwigstraße 37\, 06110 Halle (Saale)
-DESCRIPTION:DEAF BLIND DUMB (DBD) - die Post Punk-\, Goth Rock-\, Death Roc
- k-\, (C)old & New Wave-\, Minimal Synths-\, Indie-Disse im VL.\n\nQuelle: 
- https://www.ludwigstrasse37.de/
-URL:https://www.ludwigstrasse37.de/
-END:VEVENT
-BEGIN:VEVENT
 UID:319a509a4520d4127eab@vl-kalender
-DTSTAMP:20261214T205454Z
+DTSTAMP:20261221T115039Z
 DTSTART;TZID=Europe/Berlin:20261218T190000
 DTEND;TZID=Europe/Berlin:20261218T220000
 SUMMARY:VL: VORTRAG UND DISKUSSION - Till Randolf Amelung und Vojin Saša V
@@ -219,7 +61,7 @@ URL:https://www.ludwigstrasse37.de/
 END:VEVENT
 BEGIN:VEVENT
 UID:e4ef248919f3560c6155@vl-kalender
-DTSTAMP:20261214T205454Z
+DTSTAMP:20261221T115039Z
 DTSTART;TZID=Europe/Berlin:20261219T200000
 DTEND;TZID=Europe/Berlin:20261219T230000
 SUMMARY:VL: VL-Die Kneipe - Lesung: "Über das Leben und Leiden der Bartifa
@@ -235,7 +77,7 @@ URL:https://www.ludwigstrasse37.de/
 END:VEVENT
 BEGIN:VEVENT
 UID:f2bfaea5d94a58808450@vl-kalender
-DTSTAMP:20261214T205454Z
+DTSTAMP:20261221T115039Z
 DTSTART;TZID=Europe/Berlin:20261225T190000
 DTEND;TZID=Europe/Berlin:20261225T220000
 SUMMARY:VL: WEIHNACHTSTRASH
@@ -250,8 +92,30 @@ DESCRIPTION:Wenn's mal an Weihnachten wieder sowas von laaangweiiilig ist\,
 URL:https://www.ludwigstrasse37.de/
 END:VEVENT
 BEGIN:VEVENT
+UID:4a49455bd299c8126ad4@vl-kalender
+DTSTAMP:20261221T115039Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:VL: GESCHLOSSENE VERANSTALTUNG
+LOCATION:VL\, Ludwigstraße 37\, 06110 Halle (Saale)
+DESCRIPTION:Quelle: https://www.ludwigstrasse37.de/
+URL:https://www.ludwigstrasse37.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:eca327bc9ae7f383b1f5@vl-kalender
+DTSTAMP:20261221T115039Z
+DTSTART;TZID=Europe/Berlin:20270213T220000
+DTEND;TZID=Europe/Berlin:20270214T010000
+SUMMARY:VL: DEAF BLIND DUMB (DBD)
+LOCATION:VL\, Ludwigstraße 37\, 06110 Halle (Saale)
+DESCRIPTION:DEAF BLIND DUMB (DBD) - die Post Punk-\, Goth Rock-\, Death Roc
+ k-\, (C)old & New Wave-\, Minimal Synths-\, Indie-Disse im VL.\n\nQuelle: 
+ https://www.ludwigstrasse37.de/
+URL:https://www.ludwigstrasse37.de/
+END:VEVENT
+BEGIN:VEVENT
 UID:ef5b3e5346cedadf0e79@vl-kalender
-DTSTAMP:20261214T205454Z
+DTSTAMP:20261221T115039Z
 DTSTART;TZID=Europe/Berlin:20270219T200000
 DTEND;TZID=Europe/Berlin:20270219T230000
 SUMMARY:VL: MANDRAGORA TITANIA + PATH TO EXILE + PROPHETS OF THE RISING DEA
@@ -261,6 +125,49 @@ DESCRIPTION:MANDRAGORA TITANIA (Epic Folk Metal - Jena)\nPATH TO EXILE [Fac
  ebook] (Modern Melodic Death - Halle)\nPROPHETS OF THE RISING DEAD [Facebo
  ok] (Modern Melodic Death - Gräfenhainichen)\nNIHILYSM [Facebook] (Melodi
  c Death\, Metalcore - Chemnitz)\n\nQuelle: https://www.ludwigstrasse37.de/
+URL:https://www.ludwigstrasse37.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:092b8674ca229f0b040c@vl-kalender
+DTSTAMP:20261221T115039Z
+DTSTART;TZID=Europe/Berlin:20270410T220000
+DTEND;TZID=Europe/Berlin:20270411T010000
+SUMMARY:VL: DEAF BLIND DUMB (DBD)
+LOCATION:VL\, Ludwigstraße 37\, 06110 Halle (Saale)
+DESCRIPTION:DEAF BLIND DUMB (DBD) - die Post Punk-\, Goth Rock-\, Death Roc
+ k-\, (C)old & New Wave-\, Minimal Synths-\, Indie-Disse im VL.\n\nQuelle: 
+ https://www.ludwigstrasse37.de/
+URL:https://www.ludwigstrasse37.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:c83bb5aca3aed49b6832@vl-kalender
+DTSTAMP:20261221T115039Z
+DTSTART;TZID=Europe/Berlin:20270425T140000
+DTEND;TZID=Europe/Berlin:20270425T170000
+SUMMARY:VL: Flohmarkt
+LOCATION:VL\, Ludwigstraße 37\, 06110 Halle (Saale)
+DESCRIPTION:Sonntags-Flohmarkt im VL mit/ohne(?) Plattenbörse\n\nQuelle: h
+ ttps://www.ludwigstrasse37.de/
+URL:https://www.ludwigstrasse37.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:4b71a952e8ba9830bf8a@vl-kalender
+DTSTAMP:20261221T115039Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:VL: Fr-So\, 07.-09.05.2027 - VL-MAI-HOFFEST
+LOCATION:VL\, Ludwigstraße 37\, 06110 Halle (Saale)
+DESCRIPTION:tba\n\nQuelle: https://www.ludwigstrasse37.de/
+URL:https://www.ludwigstrasse37.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:e8575ab8e2b4ceb936cf@vl-kalender
+DTSTAMP:20261221T115039Z
+DTSTART;TZID=Europe/Berlin:20270703T140000
+DTEND;TZID=Europe/Berlin:20270703T170000
+SUMMARY:VL: VL-Kinderfest
+LOCATION:VL\, Ludwigstraße 37\, 06110 Halle (Saale)
+DESCRIPTION:tba\n\nQuelle: https://www.ludwigstrasse37.de/
 URL:https://www.ludwigstrasse37.de/
 END:VEVENT
 END:VCALENDAR
